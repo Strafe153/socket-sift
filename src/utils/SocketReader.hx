@@ -120,10 +120,11 @@ class SocketReader {
     }
 
     private static function parseQueues(value:String):QueueInfo {
-        var q = value.split(":");
+        var queues = value.split(":");
+
         return {
-            transmit: q[0].parseHex(),
-            receive: q[1].parseHex()
+            transmit: queues[0].parseHex(),
+            receive: queues[1].parseHex()
         };
     }
     
