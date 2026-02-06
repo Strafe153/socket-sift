@@ -1,0 +1,43 @@
+# Haxe Compiler & Libraries
+# -------------------------
+.haxelib/
+haxelib.xml
+*.pyc
+
+# Build Directories
+# -------------------------
+# Assuming your build output goes to a folder named 'build' or 'export'
+build/
+bin/
+export/
+obj/
+
+# C++ Specific (hxcpp)
+# -------------------------
+# hxcpp generates a lot of .o, .obj, and .cpp files during compilation
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.exe
+*.pdb
+
+# HaxeUI Generated Files
+# -------------------------
+# HaxeUI sometimes generates temporary assets or layout caches
+.haxeui/
+
+# IDE & Editor Specific
+# -------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# User-specific / Local config
+# -------------------------
+.local
+*.log

@@ -1,0 +1,24 @@
+<hbox style="padding: 10px; width: 100%; height: 100%;">
+    <tableview id="socketsTable" width="88%" height="100%">
+        <header>
+            <column id="netId" text="Net ID" width="5%" />
+            <column id="state" text="State" width="8%" />
+            <column id="localIp" text="Local IP" width="25%" />
+            <column id="localPort" text="Local Port" width="7%" />
+            <column id="remoteIp" text="Remote IP" width="25%" />
+            <column id="remotePort" text="Remote Port" width="9%" />
+            <column id="transmitQueue" text="Receive Queue" width="10%" />
+            <column id="receiveQueue" text="Send Queue" width="8%" />
+            <column id="uId" text="Uid" width="3%" />
+        </header>
+    </tableview>
+
+    <vbox width="12%" height="100%">
+        <label text="Options" />
+        <checkbox id="tcp" text="TCP" selected="true" />
+        <checkbox id="udp" text="UDP" selected="true" />
+        <checkbox id="ipv4" text="IP v4" selected="true" />
+        <checkbox id="ipv6" text="IP v6" selected="true" />
+        <checkbox id="listening" text="Listeting only" selected="false" />
+    </vbox>
+</hbox>
