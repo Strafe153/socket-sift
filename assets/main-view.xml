@@ -19,6 +19,6 @@
         <checkbox id="udp" text="UDP" selected="true" />
         <checkbox id="ipv4" text="IP v4" selected="true" />
         <checkbox id="ipv6" text="IP v6" selected="true" />
-        <checkbox id="listening" text="Listeting only" selected="false" />
+        <checkbox id="listening" text="Listening only" selected="false" />
     </vbox>
 </hbox>
